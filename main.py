@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "Day 14 without water. I have written my will on a leaf and left the sunlight to the spider. Tell the cactus I died fabulous."
-MAX_CHARS = 140  # the gate accepts 1..140 characters
+MAX_CHARS = 140  # gate: entry must be 1..140 characters
 
 
 def entry_text():
